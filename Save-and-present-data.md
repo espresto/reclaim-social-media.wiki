@@ -9,7 +9,7 @@ The [Twitter class](https://github.com/espresto/reclaim-social-media/blob/master
 * links are stripped of the t.co-shortener and display the link as in a tweet
 * tweets will still be prettyfied, if the twitter widget javascript (platform.twitter.com/widgets.js) is present
 
-In addition, the twitter class also grabs attachments if they are present. If an image is embeded the twitter class tries to save it as "featured image". for examples check out http://root.wirres.net/reclaim/?cat=4
+In addition, the twitter class also grabs attachments if they are present. If an image is embeded the twitter class tries to save it as "featured image". For examples check out http://root.wirres.net/reclaim/?cat=4
 
 ## Wishlist/todo
 * always save attached images in the media library and attach it as featured article image
