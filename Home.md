@@ -12,4 +12,4 @@ The idea is to copy your own data to your own server. It should work with any fu
 
 ***
 
-* [List of helpful projects or articles](helpful-projects-or-articles)
+* [List of helpful projects or articles](wiki/helpful-projects-or-articles)
