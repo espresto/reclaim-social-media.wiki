@@ -1,7 +1,7 @@
 Main development areas 
 * Development
  * Use a plugin boilerplate for the plugin
- * Add more services or modules
+ * Add more [services](Services/classes) or modules
  * Make configuration more userfriendly
 * Retrieving and saving service data
  * Work out a way to store lots of meta data from the servcices APIs
