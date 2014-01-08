@@ -1,14 +1,15 @@
-Services that Reclaim Social Media can connect to.
+Services that Reclaim Social Media can, would or should connect to.
 
 Working:
-* Twitter
-* Facebook (Status messages, shares)
-* Google+ (Status messages, shares, images, albums)
-* Flickr (Uploaded Images)
-* Youtube (Uploaded Clips, Favs)
+* Twitter (status messages ✓)
+* Facebook (status messages ✓, shares ✓)
+* Google+ (status messages ✓, shares ✓, images ✓, albums)
+* Flickr (uploaded images ✓)
+* Youtube (uploaded clips ✓, favs)
+* Goodreads (read books ✓)
 
 Todo:
-* RSS feeds
+* generic RSS feed class
 * Pinboard
 * Vimeo
 * Instagram
@@ -22,4 +23,3 @@ Todo:
 * Instagram
 * rdio
 * soundcloud
-* Goodreads
