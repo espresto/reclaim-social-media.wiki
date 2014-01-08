@@ -7,7 +7,7 @@ Working:
 * Flickr (uploaded images ✓)
 * Youtube (uploaded clips ✓, favs)
 * Goodreads (read books ✓)
-* Vine (read own vines ✓)
+* Vine (uploaded vines ✓)
 
 Todo:
 * generic RSS feed class
