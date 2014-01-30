@@ -1,26 +1,27 @@
 Services that Reclaim Social Media can, would or should connect to.
 
 Working:
-* Twitter (status messages ✓)
+* Twitter (status messages ✓, optional favs ✓)
 * Facebook (status messages ✓, shares ✓)
-* Google+ (status messages ✓, shares ✓, images ✓, albums)
-* Flickr (uploaded images ✓)
-* Youtube (uploaded clips ✓, favs)
+* Google+ (status messages ✓, shares ✓, images ✓, albums ✓)
+* Flickr (uploaded images ✓, favs)
+* Youtube (uploaded clips ✓, optional favs ✓)
 * Goodreads (read books ✓)
 * Vine (uploaded vines ✓)
+* Instagram (uploaded vines ✓, favs)
+* Pinboard / Delicious (bookmarks ✓)
+* 4square (checkins ✓, checkin images ✓)
+* GitHub (commits ✓)
+* Moves (daily activity ✓)
 
 Todo:
 * generic RSS feed class
-* Pinboard
-* Vimeo
-* Instagram
+* Vimeo (uploaded clips, optional favs)
 * Pinterest
 * app.net
 
 ?
-* 4square
-* last fm
+* last.fm
 * Pocket
-* Instagram
 * rdio
 * soundcloud
