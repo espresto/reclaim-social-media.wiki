@@ -19,6 +19,7 @@ Todo:
 * Vimeo (uploaded clips, optional favs)
 * Pinterest
 * app.net
+* tumblr
 
 ?:
 * last.fm
